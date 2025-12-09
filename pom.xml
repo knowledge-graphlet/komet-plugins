@@ -13,7 +13,7 @@
 
     <groupId>dev.ikm.komet.plugins</groupId>
     <artifactId>komet-plugins</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.0.0-example-SNAPSHOT</version>
     <packaging>jar</packaging>
 
     <name>Komet Plugins</name>
